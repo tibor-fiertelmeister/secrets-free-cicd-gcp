@@ -1,0 +1,21 @@
+# Security-critical repository paths.
+# Current owner: individual maintainer.
+# Production recommendation: independent security and platform teams.
+
+# CI/CD workflows, dependency automation and ownership rules
+/.github/ @tibor-fiertelmeister
+
+# Security policies and regression tests
+/tests/ @tibor-fiertelmeister
+
+# Cloud infrastructure and IAM configuration
+/terraform/ @tibor-fiertelmeister
+
+# Dependency management scripts
+/scripts/ @tibor-fiertelmeister
+
+# Python dependency manifests
+/requirements-*.txt @tibor-fiertelmeister
+
+# Sensitive file exclusion rules
+/.gitignore @tibor-fiertelmeister
